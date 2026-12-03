@@ -49,3 +49,9 @@ To clearly distinguish solo contest/practice solutions from post-contest referen
   **/
   ```
 
+## Documentation
+
+- [`doc/strategy.md`](doc/strategy.md): Pre-submission checklist, implementation patterns, high-frequency archetypes, 2-minute pattern printers, and live contest pacing.
+- [`doc/30_day_plan.md`](doc/30_day_plan.md): 30-day structured improvement plan and training log tailored to recent rounds (`r943`–`r1134`).
+
+
